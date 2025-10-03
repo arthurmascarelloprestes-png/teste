@@ -1,0 +1,190 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>IA Explorer - Inteligência Artificial</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="container">
+        <!-- Sidebar de Navegação -->
+        <nav class="sidebar" id="sidebar">
+            <div class="sidebar-header">
+                <h1>IA Explorer</h1>
+            </div>
+            <ul class="nav-list">
+                <li><button class="nav-btn active" data-page="home">🏠 Home</button></li>
+                <li><button class="nav-btn" data-page="history">📜 História</button></li>
+                <li><button class="nav-btn" data-page="learning">🎓 Como Aprende</button></li>
+                <li><button class="nav-btn" data-page="applications">⚙️ Aplicações</button></li>
+                <li><button class="nav-btn" data-page="future">🔮 Futuro</button></li>
+            </ul>
+        </nav>
+
+        <!-- Botão Mobile para Abrir Sidebar -->
+        <button class="mobile-menu-btn" id="mobileMenuBtn">☰</button>
+
+        <!-- Conteúdo Principal -->
+        <main class="main-content">
+            <div class="content-wrapper">
+                <!-- Página Home -->
+                <section id="home" class="page active">
+                    <h1 class="page-title">Inteligência Artificial: Uma Jornada Fascinante</h1>
+                    <div class="page-content">
+                        <h2>Bem-vindo ao Mundo da IA</h2>
+                        <p>A Inteligência Artificial está transformando nosso mundo de maneiras profundas. Desde assistentes virtuais até carros autônomos, a IA está se tornando parte integrante do nosso cotidiano.</p>
+                        
+                        <div class="grid-cards">
+                            <div class="card">
+                                <h3>O Que é IA?</h3>
+                                <p>A Inteligência Artificial é o campo da ciência da computação dedicado a criar sistemas capazes de realizar tarefas que normalmente exigiriam inteligência humana.</p>
+                            </div>
+                            <div class="card accent">
+                                <h3>Importância Atual</h3>
+                                <p>Com avanços recentes em aprendizado de máquina e processamento de dados, a IA está revolucionando setores como saúde, educação, negócios e muito mais.</p>
+                            </div>
+                        </div>
+
+                        <img src="https://via.placeholder.com/600x400/3B82F6/FFFFFF?text=IA+Futurista" alt="Representação visual de inteligência artificial com redes neurais" class="content-image">
+                    </div>
+                </section>
+
+                <!-- Página História -->
+                <section id="history" class="page">
+                    <h1 class="page-title">História da Inteligência Artificial</h1>
+                    <div class="page-content">
+                        <h2>Linha do Tempo da IA</h2>
+                        <div class="timeline">
+                            <div class="timeline-item">
+                                <h3>1950s: Nascimento da IA</h3>
+                                <p>Alan Turing propõe o "Teste de Turing" e o termo "Inteligência Artificial" é cunhado por John McCarthy na Conferência de Dartmouth em 1956.</p>
+                            </div>
+                            <div class="timeline-item secondary">
+                                <h3>1960s-70s: Primeiros Sistemas</h3>
+                                <p>Desenvolvimento dos primeiros sistemas especialistas e programas como ELIZA, que simulava um psicoterapeuta rogeriano.</p>
+                            </div>
+                            <div class="timeline-item accent">
+                                <h3>1980s-90s: Aprendizado de Máquina</h3>
+                                <p>Avanços em redes neurais e algoritmos de aprendizado. Crescimento do interesse em sistemas baseados em conhecimento.</p>
+                            </div>
+                            <div class="timeline-item">
+                                <h3>2000s-Presente: Revolução Moderna</h3>
+                                <p>Big Data, deep learning e GPUs possibilitam avanços espetaculares. Assistentes virtuais, carros autônomos e GPT transformam a paisagem tecnológica.</p>
+                            </div>
+                        </div>
+                        <img src="https://via.placeholder.com/600x300/3B82F6/FFFFFF?text=Linha+do+Tempo+IA" alt="Linha do tempo da IA" class="content-image">
+                    </div>
+                </section>
+
+                <!-- Página Como Aprende -->
+                <section id="learning" class="page">
+                    <h1 class="page-title">Como as IAs Aprendem</h1>
+                    <div class="page-content">
+                        <h2>Métodos de Aprendizado</h2>
+                        <div class="grid-cards">
+                            <div class="card">
+                                <h3>Aprendizado Supervisionado</h3>
+                                <p>A IA aprende com dados rotulados. É apresentada com exemplos de entrada e as saídas desejadas, aprendendo a mapear entradas para saídas.</p>
+                            </div>
+                            <div class="card accent">
+                                <h3>Aprendizado Não Supervisionado</h3>
+                                <p>A IA encontra padrões em dados não rotulados. Útil para clustering, redução de dimensionalidade e descoberta de padrões ocultos.</p>
+                            </div>
+                            <div class="card">
+                                <h3>Aprendizado por Reforço</h3>
+                                <p>A IA aprende através de tentativa e erro, recebendo recompensas ou penalidades por suas ações, como em sistemas de jogos ou robótica.</p>
+                            </div>
+                            <div class="card accent">
+                                <h3>Deep Learning</h3>
+                                <p>Usa redes neurais profundas com múltiplas camadas para aprender representações complexas de dados. Base para muitos avanços recentes.</p>
+                            </div>
+                        </div>
+                        <img src="https://via.placeholder.com/600x400/3B82F6/FFFFFF?text=Rede+Neural" alt="Diagrama de rede neural" class="content-image">
+                    </div>
+                </section>
+
+                <!-- Página Aplicações -->
+                <section id="applications" class="page">
+                    <h1 class="page-title">Aplicações Práticas da IA</h1>
+                    <div class="page-content">
+                        <h2>IA no Mundo Real</h2>
+                        <div class="grid-cards small">
+                            <div class="card">
+                                <h3>Assistentes Virtuais</h3>
+                                <p>Siri, Alexa, Google Assistant</p>
+                            </div>
+                            <div class="card accent">
+                                <h3>Diagnóstico Médico</h3>
+                                <p>Análise de imagens médicas</p>
+                            </div>
+                            <div class="card">
+                                <h3>Carros Autônomos</h3>
+                                <p>Sistemas de direção automatizada</p>
+                            </div>
+                            <div class="card accent">
+                                <h3>Recomendações</h3>
+                                <p>Netflix, Amazon, Spotify</p>
+                            </div>
+                            <div class="card">
+                                <h3>Tradução</h3>
+                                <p>Google Translate, tradutores automáticos</p>
+                            </div>
+                            <div class="card accent">
+                                <h3>Detecção de Fraude</h3>
+                                <p>Sistemas bancários e financeiros</p>
+                            </div>
+                        </div>
+                        <div class="card muted">
+                            <h3>Impacto na Sociedade</h3>
+                            <p>A IA está transformando indústrias, criando novas oportunidades e levantando questões importantes sobre ética, privacidade e o futuro do trabalho. É crucial entender essas tecnologias para participar ativamente dessas discussões.</p>
+                        </div>
+                        <img src="https://via.placeholder.com/600x300/3B82F6/FFFFFF?text=Cidade+Futurista" alt="Cidade com IA" class="content-image">
+                    </div>
+                </section>
+
+                <!-- Página Futuro -->
+                <section id="future" class="page">
+                    <h1 class="page-title">O Futuro da Inteligência Artificial</h1>
+                    <div class="page-content">
+                        <h2>Rumos Futuros da IA</h2>
+                        <div class="grid-cards">
+                            <div class="card">
+                                <h3>IA Generalista</h3>
+                                <p>O desenvolvimento de sistemas capazes de realizar qualquer tarefa intelectual que um ser humano possa fazer, em vez de serem especializados em domínios específicos.</p>
+                            </div>
+                            <div class="card accent">
+                                <h3>Ética e Regulamentação</h3>
+                                <p>Discussões importantes sobre privacidade, viés algorítmico, transparência e controle das tecnologias de IA estão ganhando destaque global.</p>
+                            </div>
+                            <div class="card">
+                                <h3>IA Explicável</h3>
+                                <p>Desenvolvimento de sistemas que podem explicar suas decisões e processos de pensamento, tornando a IA mais transparente e confiável.</p>
+                            </div>
+                            <div class="card accent">
+                                <h3>Colaboração Humano-IA</h3>
+                                <p>Foco em sistemas que aumentam as capacidades humanas em vez de substituí-las, criando parcerias sinérgicas entre pessoas e máquinas.</p>
+                            </div>
+                        </div>
+                        <div class="card muted">
+                            <h3>Preparando-se para o Futuro</h3>
+                            <p>À medida que a IA continua a evoluir, é essencial que a sociedade se eduque sobre essas tecnologias, participe das discussões éticas e se prepare para os cambios transformadores que estão por vir.</p>
+                        </div>
+                        <img src="https://via.placeholder.com/600x300/3B82F6/FFFFFF?text=Colaboração+Humano-IA" alt="Futuro da IA" class="content-image">
+                    </div>
+                </section>
+            </div>
+        </main>
+
+        <!-- Overlay para Mobile -->
+        <div class="overlay" id="overlay"></div>
+    </div>
+
+    <script src="script.js"></script>
+
+    <!-- Botão de alternância de brilho -->
+<button id="toggleThemeBtn" class="theme-toggle-btn" title="Alternar tema">🌙</button>
+
+
+</body>
+</html>
